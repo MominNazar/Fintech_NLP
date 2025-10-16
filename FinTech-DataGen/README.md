@@ -125,8 +125,6 @@ MongoDB → REST Call → Format Data → Plotly.js → React Component
 
 ### Dashboard Interface
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c8ff6623-75c0-4b2f-ad62-c13ef47f6e56" />
-
 *System overview showing health status and recent activity*
 - Real-time system health monitoring via `/api/health` endpoint
 - Database connectivity status and statistics
@@ -135,9 +133,6 @@ MongoDB → REST Call → Format Data → Plotly.js → React Component
 
 ### Data Generation Interface
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/df3cfba5-a2bc-42ca-a28f-57f9bb31d7d8" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/73446abc-0331-4dfb-99b1-97c96b0b5698" />
-
 *Financial data collection and curation*
 - Symbol input with exchange selection (NASDAQ, NYSE, etc.)
 - Historical data range selection (days parameter)
@@ -145,9 +140,6 @@ MongoDB → REST Call → Format Data → Plotly.js → React Component
 - Integration with Yahoo Finance, Google News, and CoinDesk APIs
 
 ### Forecasting Interface  
-
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4992b930-98f1-4258-b6b0-27e0e6ca1e21" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8ea1d916-3f9c-4140-9a85-938793c01e80" />
 
 *Interactive forecasting with model selection and candlestick charts*
 - Model selection dropdown (Moving Average, ARIMA, LSTM, Transformer, Ensemble)
@@ -159,8 +151,6 @@ MongoDB → REST Call → Format Data → Plotly.js → React Component
 
 ### Hugging Face Models
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9f17e669-a8d5-42a0-820c-364e7b347ec7" />
-
 - All three types of ML Models (Traditional, Neural and Ensemble Methods) uploaded on Hugging Face @abdullah-daoud
 - Links:
    - https://huggingface.co/abdullah-daoud/fintech-traditional-forecasters
@@ -169,20 +159,9 @@ MongoDB → REST Call → Format Data → Plotly.js → React Component
 
 ### Traditional Models
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/dcf9bcbd-c357-41c4-a0e0-b1f4a5cce25b" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4afc8e07-639a-4d4b-8d81-f20af64ff0c8" />
-
 ### Neural Models
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c059882d-dcad-4fb7-a074-a951ca62e45a" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9d460eb1-1418-424e-94c2-ecf3c33b2101" />
-
 ### Ensemble Methods
-
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/959dcf45-8f8f-44a6-be60-71a2b5522971" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d86f6a97-47e0-4c08-967c-d97bde465321" />
-
----
 
 ## 5. Technical Implementation Highlights
 
